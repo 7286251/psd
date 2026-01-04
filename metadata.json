@@ -1,0 +1,7 @@
+{
+  "name": "Vision2PSD AI - 智能图像转分层PSD工具",
+  "description": "基于 Gemini AI 视觉分析与 ag-psd 引擎，将普通图片转化为 Photoshop 可编辑的分层 PSD 文件，采用 2026 前瞻新拟态 UI 设计。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
